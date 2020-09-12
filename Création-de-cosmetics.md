@@ -54,7 +54,7 @@ Pour ajouter une capture d'écran, il suffit de la faire glisser dans la zone de
 
 - Une liste des couleurs (au format #rrggbb) autorisées sous la forme suivante:
 `couleur de base` -> `choix 1` `choix 2` `choix 3` ...
-- Cette ligne signifie que la "couleur de base" dans l'image pourra être remplacée par l'un des 3 choix par le joueur.\
+- Cette ligne signifie que la "couleur de base" dans l'image pourra être remplacée par l'un des 3 choix par le joueur.
 Une seule couleur par élément peut être remplacée. **Vous ne pouvez pas créer des éléments à 2 couleurs personnalisables avec le système actuel.**
 
 - Une archive .zip contenant **UNIQUEMENT** l'élément de personnalisation au format .png **SANS LE TEMPLATE DE BASE DERRIÈRE**
