@@ -35,3 +35,11 @@ Commencez par ouvrir le template téléchargé à l'étape précédente avec le 
 ### Dessiner !
 Le template de base étant en nuances de gris, il est préférable lorsque c'est possible d'utiliser des couleurs vives. Par exemple pour les cheveux ou la barbe, je recommande l'utilisation de la couleur #c64524 de la palette. Gardez à l'esprit que de toutes manières, la couleur de ces éléments sera au final choisie par le joueur.
 **N'utilisez les nuances de gris que lorsque cela est indispensable (par exemple pour un élément en métal dont la couleur ne pourra pas être modifiée par le joueur).**
+
+
+## Publiez votre élément de personnalisation
+Maintenant que votre asset est terminé, vous allez devoir le publier afin qu'il puisse être évalué et ensuite éventuellement implémenté dans le jeu.
+La publication d'assets se passe dans les commentaires d'une issue crée spécialement pour l'occasion à l'adresse suivante : https://github.com/SimonROZEC/TWarves/issues/8 \
+
+Afin de publier votre élément de personnalisation, il vous suffit de poster un nouveau commentaire en indiquant quelques informations
+
