@@ -67,4 +67,4 @@ Voici un exemple du résultat:\
 [[images/comment-example.png]]
 
 Ce qui donne au format Markdown:\
-[[images/md-examples.png]]\
+[[images/md-examples.png]]
