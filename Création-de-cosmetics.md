@@ -39,7 +39,26 @@ Le template de base étant en nuances de gris, il est préférable lorsque c'est
 
 ## Publiez votre élément de personnalisation
 Maintenant que votre asset est terminé, vous allez devoir le publier afin qu'il puisse être évalué et ensuite éventuellement implémenté dans le jeu.
-La publication d'assets se passe dans les commentaires d'une issue crée spécialement pour l'occasion à l'adresse suivante : https://github.com/SimonROZEC/TWarves/issues/8 \
+La publication d'assets se passe dans les commentaires d'une issue crée spécialement pour l'occasion à l'adresse suivante : https://github.com/SimonROZEC/TWarves/issues/8
 
 Afin de publier votre élément de personnalisation, il vous suffit de poster un nouveau commentaire en indiquant quelques informations
+[[images/asset-comment.png]]
 
+
+Afin de simplifier la procédure, les messages devront suivre une structure spécifique:
+```markdown
+### Nom de l'élément de customisation (type*)
+
+- Une capture d'écran de l'élément sur le template de base (cela me permet de bien ancrer l'objet au personnage dans le jeu).
+Pour ajouter une capture d'écran, il suffit de la faire glisser dans la zone de message
+
+- Une liste des couleurs (au format #rrggbb) autorisées sous la forme suivante:
+`couleur de base` -> `choix 1` `choix 2` `choix 3` ...
+
+- Une archive .zip contenant **UNIQUEMENT** l'élément de personnalisation au format .png **SANS LE TEMPLATE DE BASE DERRIÈRE**
+Encore une fois, il vous suffit de faire glisser l'archive dans la zone de message pour la poster.
+```
+
+Voici un exemple du résultat:\
+[[images/comment-example.png]]
+Et au format Markdown:\
