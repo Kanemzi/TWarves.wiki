@@ -20,4 +20,18 @@ Dans TWarves, tous les assets graphiques doivent respecter une palette de couleu
 Pour télécharger une version de la palette, il suffit de se rendre à l'adresse ci-dessus, de sélectionner la version souhaitée et de cliquer sur "_Download_": [[images/download-palette.png]]
 
 
-## Télécharger le template de base
+## Commencer à dessiner
+### Télécharger le template de base
+Pour commencer à dessiner vos propres éléments de personnalisation, il vous faut d'abord télécharger l'image de base qui vous donnera les dimensions du personnage ainsi que l'emplacement des yeux et de la bouche.
+Cette image peut être trouvée à cette adresse: https://github.com/SimonROZEC/TWarves/blob/master/assets/cosmetics/cosmetics-template.png \
+Comme pour la palette de couleurs, il vous suffit de cliquer sur le bouton "_Download_" pour récupérer l'image.
+
+### Se préparer pour dessiner
+Commencez par ouvrir le template téléchargé à l'étape précédente avec le logiciel de dessin que vous souhaitez utiliser.
+
+* Si votre logiciel permet la gestion de layers. Créez un nouveau layer sur lequel vous dessinerez votre élément de personnalisation (afin de ne pas altérer le template de base).
+* Si votre logiciel ne gère pas les layers vous pouvez dessiner directement sur le template de base mais cela rendra peut être les prochaines étapes plus difficiles.
+
+### Dessiner !
+Le template de base étant en nuances de gris, il est préférable lorsque c'est possible d'utiliser des couleurs vives. Par exemple pour les cheveux ou la barbe, je recommande l'utilisation de la couleur #c64524 de la palette. Gardez à l'esprit que de toutes manières, la couleur de ces éléments sera au final choisie par le joueur.
+**N'utilisez les nuances de gris que lorsque cela est indispensable (par exemple pour un élément en métal dont la couleur ne pourra pas être modifiée par le joueur).**
