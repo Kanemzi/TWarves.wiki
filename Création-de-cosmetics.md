@@ -6,7 +6,7 @@ Dans les premières version du jeu, les seuls éléments à la forme modifiable 
 * Un accessoire au niveau des yeux
 * Un accessoire au niveau de la bouche ou une barbe
 
-La couleur de ces éléments pourra ou non être définie comme modifiable par le joueur.
+La couleur de ces éléments pourra ou non être définie comme modifiable par le joueur. Le joueur ne pourra porter qu'un élément de chaque type à la fois.
 
 [[images/cosmetics-sample.png]]\
 _Un exemple de forme pour chaque type d'élément_
@@ -54,11 +54,17 @@ Pour ajouter une capture d'écran, il suffit de la faire glisser dans la zone de
 
 - Une liste des couleurs (au format #rrggbb) autorisées sous la forme suivante:
 `couleur de base` -> `choix 1` `choix 2` `choix 3` ...
+- Cette ligne signifie que la "couleur de base" dans l'image pourra être remplacée par l'un des 3 choix par le joueur.\
+Une seule couleur par élément peut être remplacée. **Vous ne pouvez pas créer des éléments à 2 couleurs personnalisables avec le système actuel.**
 
 - Une archive .zip contenant **UNIQUEMENT** l'élément de personnalisation au format .png **SANS LE TEMPLATE DE BASE DERRIÈRE**
 Encore une fois, il vous suffit de faire glisser l'archive dans la zone de message pour la poster.
 ```
 
+\* Le type à côté du nom de l'élément peut être soit: **tête** (pour les cheveux ou les accessoires posés sur la tête), **yeux** ou **bouche** (pour les barbes ou les accessoires au niveau de la bouche)
+
 Voici un exemple du résultat:\
-[[images/comment-example.png]]
-Et au format Markdown:\
+[[images/comment-example.png]]\
+
+Ce qui donne au format Markdown:\
+[[images/md-examples.png]]\
