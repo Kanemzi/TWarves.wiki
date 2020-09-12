@@ -64,7 +64,7 @@ Encore une fois, il vous suffit de faire glisser l'archive dans la zone de messa
 \* Le type à côté du nom de l'élément peut être soit: **tête** (pour les cheveux ou les accessoires posés sur la tête), **yeux** ou **bouche** (pour les barbes ou les accessoires au niveau de la bouche)
 
 Voici un exemple du résultat:\
-[[images/comment-example.png]]\
+[[images/comment-example.png]]
 
 Ce qui donne au format Markdown:\
 [[images/md-examples.png]]\
